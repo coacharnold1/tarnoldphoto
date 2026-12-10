@@ -584,12 +584,12 @@ export const portfolioItems: PhotoItem[] = [
   {
     id: '080',
     slug: '85a9796',
-    title: 'Untitled',
+    title: 'Art Thinker',
     image: '/portfolio/art/_85A9796.jpg',
     description: '',
     date: '2026-12-10',
     category: 'art',
-    featured: false,
+    featured: true,
   },
 ];
 
