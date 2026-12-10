@@ -581,6 +581,16 @@ export const portfolioItems: PhotoItem[] = [
     category: 'art',
     featured: false,
   },
+  {
+    id: '080',
+    slug: '85a9796',
+    title: 'Untitled',
+    image: '/portfolio/art/_85A9796.jpg',
+    description: '',
+    date: '2026-12-10',
+    category: 'art',
+    featured: false,
+  },
 ];
 
 export function getPhotosByCategory(category: PhotoCategory): PhotoItem[] {
