@@ -594,9 +594,9 @@ export const portfolioItems: PhotoItem[] = [
   {
     id: '81',
     slug: 'r5ta0525',
-    title: 'Santa Eyes',
+    title: 'Santa Eyes ',
     image: '/portfolio/family/R5TA0525.jpg',
-    description: 'Finn and Santa\'s Helper',
+    description: 'Finny and Santa\'s Helper',
     date: '2026-12-15',
     category: 'family',
     featured: false,
