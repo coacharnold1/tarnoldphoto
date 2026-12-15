@@ -596,7 +596,7 @@ export const portfolioItems: PhotoItem[] = [
     slug: 'r5ta0525',
     title: 'Santa Eyes',
     image: '/portfolio/family/R5TA0525.jpg',
-    description: 'Parsippany Santa,  Finny and a friend.',
+    description: 'Finn and Santa\'s Helper',
     date: '2026-12-15',
     category: 'family',
     featured: false,
