@@ -608,5 +608,5 @@ export function getPhotosByCategory(category: PhotoCategory): PhotoItem[] {
 }
 
 export function getFeaturedPhotos(): PhotoItem[] {
-  return portfolioItems.filter((p) => p.featured).slice(0, 5);
+  return portfolioItems.filter((p) => p.featured).slice(0, 6);
 }
