@@ -599,7 +599,7 @@ export const portfolioItems: PhotoItem[] = [
     description: 'Finny and Santa\'s Helper',
     date: '2026-12-15',
     category: 'family',
-    featured: false,
+    featured: true,
   },
 ];
 
