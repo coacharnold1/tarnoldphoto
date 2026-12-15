@@ -591,6 +591,16 @@ export const portfolioItems: PhotoItem[] = [
     category: 'art',
     featured: true,
   },
+  {
+    id: '81',
+    slug: 'r5ta0525',
+    title: 'Santa Eyes',
+    image: '/portfolio/family/R5TA0525.jpg',
+    description: 'Finny and Santa\'s Helper',
+    date: '2026-12-15',
+    category: 'family',
+    featured: false,
+  },
 ];
 
 export function getPhotosByCategory(category: PhotoCategory): PhotoItem[] {
